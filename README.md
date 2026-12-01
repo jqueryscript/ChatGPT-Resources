@@ -189,6 +189,7 @@
 - [ChatGPT](https://github.com/nisabmohd/ChatGPT) - ChatGPT clone using openAI API.
 - [TrippingLettuce](https://github.com/TrippingLettuce/ChatGPT-Generated-Articles-to-WordPress) - AI generated WordPress articles, with images
 - [chatgpt_please_improve_my_paper_writing](https://github.com/ashawkey/chatgpt_please_improve_my_paper_writing) - A thin wrapper of chatgpt with a gradio interface for improving academic writing.
+- [HumanPen](https://humanpen.net/) - Cloud-based academic document rewriting, translation, citation formatting, and condensation.
 - [ChatGPTFreeApp](https://github.com/ztjhz/ChatGPTFreeApp) - An amazing open-source web app that allows you to play with OpenAI's ChatGPT API for free!
 - [chatgpt-raycast](https://github.com/abielzulio/chatgpt-raycast) - Interact with OpenAI's ChatGPT right from your command bar.
 - [AIShader](https://github.com/keijiro/AIShader) - ChatGPT-powered shader generator for Unity.
